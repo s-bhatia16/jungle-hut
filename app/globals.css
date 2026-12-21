@@ -84,21 +84,18 @@ p { max-width: 62ch; text-wrap: pretty; }
 .clip-toggle { position: absolute; right: 16px; bottom: 16px; width: 44px; height: 44px; border: 0; border-radius: 50%; background: rgb(6 54 45 / .7); color: var(--cream); display: grid; place-items: center; }
 .clip-toggle svg { width: 20px; fill: currentColor; }
 
-/* 1. Hero */
-.hero { position: relative; display: flex; flex-direction: column; justify-content: flex-end; min-height: max(100svh, 640px); color: var(--cream); background: var(--ink); overflow: hidden; }
-.hero-clip { position: absolute; inset: 0; }
-.hero-clip::after { content: ''; position: absolute; inset: 0; background: linear-gradient(transparent 25%, rgb(3 20 16 / .72) 78%); pointer-events: none; }
-.hero-clip .clip-toggle { bottom: auto; top: 104px; right: clamp(20px, 4.5vw, 72px); z-index: 3; }
-.hero-text { position: relative; z-index: 2; display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 24px clamp(40px, 6vw, 110px); align-items: end; padding-top: 140px; }
-.hero h1 { font-size: clamp(40px, 6vw, 100px); line-height: 1.04; }
-.hero-side { display: grid; gap: 20px; justify-items: start; }
-.film-button { border: 0; background: none; padding: 6px 0; font-weight: 500; text-decoration: underline; text-underline-offset: 6px; }
+/* 1. Hero. Film captions sit between 47% and 55% of the height; keep that band clear. */
+.hero { position: relative; display: flex; flex-direction: column; justify-content: flex-end; height: max(100svh, 600px); color: var(--cream); background: var(--ink); overflow: hidden; }
+.hero-clip { --edge: max(clamp(20px, 4.5vw, 72px), (100vw - 1320px) / 2); position: absolute; inset: 0; }
+.hero-clip::after { content: ''; position: absolute; inset: 56% 0 0; background: linear-gradient(transparent, rgb(3 20 16 / .82) 45%); pointer-events: none; }
+.hero-clip .clip-toggle { bottom: auto; top: 100px; right: var(--edge); z-index: 3; }
+.hero-clip .clip-sound { right: calc(var(--edge) + 54px); width: auto; padding: 0 18px; border-radius: 99px; font-weight: 600; font-size: 16px; }
+.hero-text { position: relative; z-index: 2; display: grid; grid-template-columns: max-content minmax(0, 560px); justify-content: space-between; gap: 20px 48px; align-items: end; }
+.hero h1 { font-size: clamp(30px, min(3.9vw, 7.4svh), 64px); line-height: 1.06; }
+.hero-side { display: grid; gap: 16px; justify-items: start; }
+.hero-side p { line-height: 1.45; }
 .feathers { position: relative; display: block; width: 100%; height: clamp(90px, 15vw, 230px); margin-bottom: -1px; }
-.hero .feathers { z-index: 1; margin-top: 12px; }
-.film { width: min(94vw, 1200px); max-width: none; padding: 0; border: 0; background: none; color: var(--cream); }
-.film::backdrop { background: rgb(3 20 16 / .92); }
-.film video { width: 100%; aspect-ratio: 16/9; background: #000; }
-.film-close { min-height: 44px; margin-top: 12px; border: 0; background: none; font-weight: 600; text-decoration: underline; text-underline-offset: 6px; }
+.hero .feathers { z-index: 1; height: clamp(70px, min(11vw, 17svh), 190px); margin-top: 0; }
 
 /* Section heading: title left, introduction right */
 .head { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 24px 72px; align-items: end; margin-bottom: clamp(36px, 4.5vw, 68px); }
@@ -293,6 +290,17 @@ p { max-width: 62ch; text-wrap: pretty; }
 .page-list h2 { font-size: 24px; letter-spacing: 0; margin-bottom: 6px; }
 .page-top .form { width: min(100%, 720px); }
 
+/* Phones and upright tablets: film on top, whole captions visible, text below it */
+@media (max-width: 760px), (max-aspect-ratio: 6/5) {
+  .hero { height: auto; justify-content: flex-start; }
+  .hero-clip { position: relative; inset: auto; height: min(100vw, 60svh); min-height: 340px; }
+  .hero-clip::after { content: none; }
+  .hero-clip .clip-toggle { top: auto; bottom: 14px; }
+  .hero-text { grid-template-columns: minmax(0, 1fr); padding-top: 26px; }
+  .hero h1 { font-size: clamp(34px, 9.4vw, 64px); }
+  .hero .feathers { margin-top: 8px; }
+}
+
 @media (max-width: 1080px) {
   .menu-button { display: block; }
   .header nav { display: none; position: absolute; inset: 100% 0 auto; flex-direction: column; align-items: flex-start; gap: 4px; padding: 12px clamp(20px, 4.5vw, 72px) 32px; background: var(--cream); }
@@ -311,8 +319,7 @@ p { max-width: 62ch; text-wrap: pretty; }
   .range > .media { width: 62%; }
   .doors, .trio { grid-template-columns: minmax(0, 1fr); }
   .trio .media { aspect-ratio: 4/3; }
-  .hero-text, .head, .journey-head, .story, .builder, .split, .closing .wrap, .stories article:first-child { grid-template-columns: minmax(0, 1fr); }
-  .hero-text { padding-top: 110px; }
+  .head, .journey-head, .story, .builder, .split, .closing .wrap, .stories article:first-child { grid-template-columns: minmax(0, 1fr); }
   /* Large clip on top, the two small ones side by side below */
   .reel, .reel-flip { grid-template-columns: 1fr 1fr; grid-template-rows: 2fr 1fr; aspect-ratio: 32/27; }
   .reel > :first-child { grid-column: 1 / -1; grid-row: 1; }

@@ -2,7 +2,6 @@ import Link from 'next/link';
 import Clip from '@/components/Clip';
 import EnquiryForm from '@/components/EnquiryForm';
 import Feathers from '@/components/Feathers';
-import FilmButton from '@/components/FilmButton';
 import Media from '@/components/Media';
 import NotifyLink from '@/components/NotifyLink';
 import Reel from '@/components/Reel';
@@ -12,9 +11,9 @@ export default function Home() {
   const [lead, ...rest] = stories;
   return (
     <>
-      {/* Hero */}
+      {/* Hero. The film has its own captions in the middle of the frame, so our text stays low. */}
       <section className="hero">
-        <Clip className="hero-clip" src="/media/hero-loop.mp4" mobileSrc="/media/hero-loop-mobile.mp4" poster="/media/hero-poster.jpg" label="Scenes of India: a river at sunset, a peacock, tea gardens, spices and chai" eager />
+        <Clip className="hero-clip" src="/media/brand-film.mp4" mobileSrc="/media/brand-film-mobile.mp4" poster="/media/hero-poster.jpg" label="Jungle Hut brand film: scenes of India, its tea gardens, spices, fox nuts and chai" eager sound />
         <div className="wrap hero-text">
           <h1>India&rsquo;s Heritage.<br />The World&rsquo;s Table.</h1>
           <div className="hero-side">
@@ -23,7 +22,6 @@ export default function Home() {
               <a className="button button-orange" href="#waitlist">Join the Waitlist</a>
               <a className="button button-ghost" href="#story">Discover Our World</a>
             </div>
-            <FilmButton />
           </div>
         </div>
         <Feathers />

@@ -29,7 +29,7 @@ export const categories = [
 // add `src: '/media/clips/file.mp4'` (and a `poster` image). See the README.
 export const clips = {
   tea: [
-    { label: 'Tea estate, wide view', src: '/media/tea-gardens.mp4', poster: '/media/teahill.webp' }, // stand-in, cut from the brand film
+    { label: 'Tea estate, wide view', src: '/media/tea-gardens.mp4', poster: '/media/tea-gardens.jpg' }, // stand-in, cut from the brand film
     { label: 'Hands picking tea leaves' },
     { label: 'Tea fields in morning mist' },
   ],
