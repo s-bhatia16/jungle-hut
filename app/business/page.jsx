@@ -14,7 +14,7 @@ export default function Business() {
           <h1>Bring Jungle Hut to Your Business.</h1>
           <p className="lead">For retailers, distributors, hospitality businesses and corporate buyers.</p>
           <p>Register your interest in bulk quantities, customised assortments and international supply partnerships.</p>
-          <Media label="Bulk packaging, cartons and a retail display" />
+          <Media src="/media/cup.webp" alt="A hand holding a Jungle Hut paper coffee cup against green foliage" position="50% 40%" />
         </div>
         <EnquiryForm id="business" />
       </div>

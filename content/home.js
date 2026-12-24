@@ -53,7 +53,7 @@ export const clips = {
 export const teas = [
   { name: 'Assam Black Tea', note: 'Bold and malty. Takes milk well.' },
   { name: 'Darjeeling Tea', note: 'Light and floral, with a hint of muscat grape.' },
-  { name: 'Masala Chai', note: 'Black tea simmered with milk and warm spice.' },
+  { name: 'Masala Chai', note: 'Black tea simmered with milk and warm spice.', src: '/media/card-chai.webp', alt: 'A steaming glass mug of spiced tea with a cinnamon stick', position: '62% 50%' },
   { name: 'English Breakfast', note: 'Full, brisk and familiar.' },
   { name: 'Green Tea', note: 'Fresh and grassy, with a clean finish.' },
   { name: 'Herbal Blends', note: 'Leaves, flowers and roots. Soft and aromatic.' },
@@ -78,7 +78,7 @@ export const coffee = [
 ];
 
 export const makhana = [
-  { name: 'Plain', note: 'Clean, mild and airy.' },
+  { name: 'Plain', note: 'Clean, mild and airy.', src: '/media/card-makhana.webp', alt: 'A wooden bowl of plain popped fox nuts', position: '75% 50%' },
   { name: 'Roasted Salted', note: 'Toasty, with a pinch of salt.' },
   { name: 'Black Pepper', note: 'Slow, warming heat.' },
   { name: 'Peri-Peri', note: 'Tangy chilli with citrus.' },
@@ -169,18 +169,18 @@ export const journeys = {
 };
 
 export const gifts = [
-  { name: 'Tea Discovery', contents: 'Assam, Darjeeling, masala chai and a green tea' },
-  { name: 'Coffee Lovers', contents: 'Arabica, Robusta and Indian filter coffee' },
-  { name: 'Wellness-Inspired', contents: 'Herbal blends, green tea and plain makhana' },
-  { name: 'Festive', contents: 'Masala chai, seasoned makhana and whole spices' },
-  { name: 'Indian Heritage', contents: 'One classic from each range, with its story' },
-  { name: 'Corporate Hampers', contents: 'A mixed selection, with your branding' },
+  { name: 'Tea Discovery', contents: 'Assam, Darjeeling, masala chai and a green tea', src: '/media/cat-gift.webp', alt: 'A Jungle Hut gift box decorated with peacocks and flowers' },
+  { name: 'Coffee Lovers', contents: 'Arabica, Robusta and Indian filter coffee', src: '/media/cat-gift.webp', alt: 'A Jungle Hut gift box decorated with peacocks and flowers' },
+  { name: 'Wellness-Inspired', contents: 'Herbal blends, green tea and plain makhana', src: '/media/cat-gift.webp', alt: 'A Jungle Hut gift box decorated with peacocks and flowers' },
+  { name: 'Festive', contents: 'Masala chai, seasoned makhana and whole spices', src: '/media/cat-gift.webp', alt: 'A Jungle Hut gift box decorated with peacocks and flowers' },
+  { name: 'Indian Heritage', contents: 'One classic from each range, with its story', src: '/media/cat-gift.webp', alt: 'A Jungle Hut gift box decorated with peacocks and flowers' },
+  { name: 'Corporate Hampers', contents: 'A mixed selection, with your branding', src: '/media/cat-gift.webp', alt: 'A Jungle Hut gift box decorated with peacocks and flowers' },
 ];
 
 export const stories = [
   { slug: 'assam-tea-gardens', title: "Inside Assam's Tea Gardens", excerpt: 'Flat, green and humid, the Brahmaputra valley grows tea known for its strength and malt. Meet the gardens behind the breakfast cup.', where: 'Assam, north-east India', when: 'Plucking runs roughly March to November', src: '/media/pickers.webp', alt: 'Three women in bright saris picking tea between rows of bushes' },
-  { slug: 'coffee-estates-of-coorg', title: 'The Coffee Estates of Coorg', excerpt: 'Coffee here grows under a canopy of taller trees, often with pepper vines climbing the trunks.', where: 'Kodagu, Karnataka', when: 'Blossom in spring, harvest in winter', label: 'Coorg coffee estate under shade trees' },
-  { slug: 'koraput-coffee', title: 'Discovering Koraput and Its Coffee Heritage', excerpt: 'In the hills of southern Odisha, small farms are building a name for their coffee.', where: 'Koraput, Odisha', when: 'Cooler and drier from November', label: 'Koraput hills and coffee farmers' },
+  { slug: 'coffee-estates-of-coorg', title: 'The Coffee Estates of Coorg', excerpt: 'Coffee here grows under a canopy of taller trees, often with pepper vines climbing the trunks.', where: 'Kodagu, Karnataka', when: 'Blossom in spring, harvest in winter', src: '/media/story-coorg.webp', alt: 'Rows of coffee bushes heavy with red cherries' },
+  { slug: 'koraput-coffee', title: 'Discovering Koraput and Its Coffee Heritage', excerpt: 'In the hills of southern Odisha, small farms are building a name for their coffee.', where: 'Koraput, Odisha', when: 'Cooler and drier from November', src: '/media/story-koraput.webp', alt: 'A farmer picking ripe coffee cherries by hand', position: '60% 50%' },
   { slug: 'makhana-of-bihar', title: 'The Makhana Traditions of Bihar', excerpt: 'Follow the harvest into the ponds of Mithila, where makhana is a craft as much as a crop.', where: 'Mithila, Bihar', when: 'Harvest from late summer', label: 'Makhana harvest in a Bihar pond' },
   { slug: 'spice-trails', title: 'The Spice Trails of India', excerpt: 'Pepper once drew ships from across the world to the Malabar coast. The markets still smell of it.', where: 'Kochi and the Kerala hills', when: 'Most comfortable December to March', src: '/media/chillifall.webp', alt: 'Chilli flakes falling into a wooden bowl' },
 ];
