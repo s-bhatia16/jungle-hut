@@ -11,42 +11,42 @@ export const pillars = [
 ];
 
 export const storyMedia = [
-  { src: '/media/varanasi.webp', alt: 'Riverside buildings silhouetted against an orange sunset over the water' },
-  { src: '/media/teahill.webp', alt: 'Tea bushes covering a hillside in warm evening light', position: '35% 50%' },
-  { label: 'Traditional ingredients, still life' },
+  { src: '/media/tea-terraces.webp', alt: 'Tea terraces on misty hills at sunrise', position: '30% 50%' },
+  { src: '/media/coffee-branch.webp', alt: 'A coffee branch with green and ripening red cherries in sunlight' },
+  { src: '/media/rice-pot.webp', alt: 'A steaming clay pot of rice on a stone, with a wooden spoon, peppercorns and dried chillies' },
 ];
 
 export const categories = [
-  { title: 'Tea and Chai Masala', text: 'Assam, Darjeeling, and the spice blend behind masala chai.', href: '/#teas', src: '/media/chai.webp', alt: 'A steaming glass mug of spiced tea with a cinnamon stick', position: '45% 50%' },
-  { title: 'Coffee', text: 'Beans grown in the shade of taller trees.', href: '/#coffees', src: '/media/cup.webp', alt: 'A hand holding a Jungle Hut paper coffee cup against green foliage' },
-  { title: 'Fox Nuts', text: 'Makhana: popped, crunchy and light.', href: '/#makhana', src: '/media/makhana.webp', alt: 'A wooden bowl of white popped makhana', position: '58% 50%' },
-  { title: 'Spices', text: 'Whole, ground and blended.', href: '/#spices', src: '/media/chillies.webp', alt: 'Dried red chillies heaped on a market stall', position: '75% 50%' },
-  { title: 'Gift Boxes', text: 'A little of everything, to give away.', href: '/#gifting', label: 'Closed gift box, still life' },
+  { title: 'Tea and Chai Masala', text: 'Assam, Darjeeling, and the spice blend behind masala chai.', href: '/#teas', src: '/media/cat-chai.webp', alt: 'A steaming clay cup of masala chai with ginger, cardamom, cinnamon and loose tea' },
+  { title: 'Coffee', text: 'Beans grown in the shade of taller trees.', href: '/#coffees', src: '/media/cat-coffee.webp', alt: 'Roasted coffee beans spilling from a burlap sack below a branch of red coffee cherries', position: '60% 50%' },
+  { title: 'Fox Nuts', text: 'Makhana: popped, crunchy and light.', href: '/#makhana', src: '/media/cat-makhana.webp', alt: 'A clay bowl of popped fox nuts beside a pond at golden hour' },
+  { title: 'Spices', text: 'Whole, ground and blended.', href: '/#spices', src: '/media/cat-spices.webp', alt: 'Bowls of whole and ground spices on a brass platter' },
+  { title: 'Gift Boxes', text: 'A little of everything, to give away.', href: '/#gifting', src: '/media/cat-gift.webp', alt: 'A Jungle Hut gift box decorated with peacocks and flowers' },
 ];
 
-// Homepage clips: 4 to 5 seconds each, landscape 16:9, silent, looping.
+// Homepage clips: 4.5 seconds each, landscape 16:9, silent, looping. Cut from the client's Assets folder.
 // The first in each set is the large one. Put the files in public/media/clips/ and
 // add `src: '/media/clips/file.mp4'` (and a `poster` image). See the README.
 export const clips = {
   tea: [
-    { label: 'Tea estate, wide view', src: '/media/tea-gardens.mp4', poster: '/media/tea-gardens.jpg' }, // stand-in, cut from the brand film
-    { label: 'Hands picking tea leaves' },
-    { label: 'Tea fields in morning mist' },
+    { label: 'Tea estate, wide view', src: '/media/clips/tea-estate.mp4', poster: '/media/clips/tea-estate.jpg' },
+    { label: 'Hands picking tea leaves', src: '/media/clips/tea-picking.mp4', poster: '/media/clips/tea-picking.jpg' },
+    { label: 'Tea fields in morning mist', src: '/media/clips/tea-mist.mp4', poster: '/media/clips/tea-mist.jpg' },
   ],
   coffee: [
-    { label: 'Coffee plantation under shade trees' },
-    { label: 'Coffee cherries being picked' },
-    { label: 'Beans roasting or coffee brewing' },
+    { label: 'Coffee plantation under shade trees', src: '/media/clips/coffee-plantation.mp4', poster: '/media/clips/coffee-plantation.jpg' },
+    { label: 'Coffee cherries being picked', src: '/media/clips/coffee-picking.mp4', poster: '/media/clips/coffee-picking.jpg' },
+    { label: 'Coffee beans roasting', src: '/media/clips/coffee-roasting.mp4', poster: '/media/clips/coffee-roasting.jpg' },
   ],
   makhana: [
-    { label: 'Fox nut farmers harvesting in a Bihar pond' },
-    { label: 'Seeds roasting and popping' },
-    { label: 'Fox nuts served in a bowl' },
+    { label: 'Fox nuts tipping out of a basket', src: '/media/clips/makhana-basket.mp4', poster: '/media/clips/makhana-basket.jpg' },
+    { label: 'Fox nuts falling onto a wooden table', src: '/media/clips/makhana-falling.mp4', poster: '/media/clips/makhana-falling.jpg' },
+    { label: 'Fox nuts served in a bowl', src: '/media/clips/makhana-bowl.mp4', poster: '/media/clips/makhana-bowl.jpg' },
   ],
   spices: [
-    { label: 'Indian spice market' },
-    { label: 'Spices being ground' },
-    { label: 'Spices drying at a farm' },
+    { label: 'Indian spice market', src: '/media/clips/spice-market.mp4', poster: '/media/clips/spice-market.jpg' },
+    { label: 'Chilli flakes being ground', src: '/media/clips/spice-grinding.mp4', poster: '/media/clips/spice-grinding.jpg' },
+    { label: 'Chillies drying at a farm', src: '/media/clips/spice-drying.mp4', poster: '/media/clips/spice-drying.jpg' },
   ],
 };
 
