@@ -1,6 +1,5 @@
 import GiftBuilder from '@/components/GiftBuilder';
-import Media from '@/components/Media';
-import { gifts } from '@/content/home';
+import { giftImage, gifts } from '@/content/home';
 
 export const metadata = {
   title: 'Gifting',
@@ -10,20 +9,16 @@ export const metadata = {
 export default function Gifting() {
   return (
     <>
-      <section className="section page-top">
-        <div className="wrap">
+      <section className="gift-feature gift-page">
+        <div className="gift-photo"><img src={giftImage.src} alt={giftImage.alt} /></div>
+        <div className="gift-text">
           <h1>Give a Taste of India.</h1>
-          <p className="lead">Thoughtfully curated gifts inspired by India&rsquo;s flavours and heritage. These are our proposed collections, with suggested contents.</p>
+          <p>Curated gifts inspired by India&rsquo;s flavours and heritage. Our proposed collections:</p>
+          <dl className="gift-list">
+            {gifts.map((g) => <div key={g.name}><dt>{g.name}</dt><dd>{g.contents}</dd></div>)}
+          </dl>
           <a className="button" href="#gift-box">Build Your Gift Box</a>
         </div>
-        <ul className="wrap gifts">
-          {gifts.map((g) => (
-            <li key={g.name}>
-              <Media {...g} label={`${g.name} box, open`} />
-              <h2>{g.name}</h2><p>{g.contents}</p>
-            </li>
-          ))}
-        </ul>
       </section>
       <section className="section sand" id="gift-box">
         <div className="wrap">

@@ -5,7 +5,7 @@ import Feathers from '@/components/Feathers';
 import Media from '@/components/Media';
 import NotifyLink from '@/components/NotifyLink';
 import Reel from '@/components/Reel';
-import { categories, clips, culture, gifts, pillars, stories, storyMedia } from '@/content/home';
+import { categories, clips, culture, giftImage, gifts, pillars, stories, storyMedia } from '@/content/home';
 
 export default function Home() {
   const [lead, ...rest] = stories;
@@ -138,23 +138,15 @@ export default function Home() {
         <Reel clips={clips.spices} flip />
       </section>
 
-      {/* Gifting */}
-      <section className="section" id="gifting">
-        <div className="wrap head">
+      {/* Gifting: one featured box, collections named beside it */}
+      <section className="gift-feature" id="gifting">
+        <div className="gift-photo"><img src={giftImage.src} alt={giftImage.alt} loading="lazy" /></div>
+        <div className="gift-text">
           <h2>Give a Taste of India.</h2>
-          <div>
-            <p>Thoughtfully curated gifts inspired by India&rsquo;s flavours and heritage. These are our proposed collections, with suggested contents.</p>
-            <Link className="button" href="/gifting">Explore Gift Boxes</Link>
-          </div>
+          <p>Curated gifts inspired by India&rsquo;s flavours and heritage.</p>
+          <ul className="gift-names">{gifts.map((g) => <li key={g.name}>{g.name}</li>)}</ul>
+          <Link className="button" href="/gifting">Explore Gift Boxes</Link>
         </div>
-        <ul className="wrap gifts">
-          {gifts.map((g) => (
-            <li key={g.name}>
-              <Media {...g} label={`${g.name} box, open`} />
-              <h3>{g.name}</h3><p>{g.contents}</p>
-            </li>
-          ))}
-        </ul>
       </section>
 
       {/* Custom gift box and business: the forms are on their own pages */}

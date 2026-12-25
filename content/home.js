@@ -168,13 +168,15 @@ export const journeys = {
   },
 };
 
+export const giftImage = { src: '/media/gift-feature.webp', alt: 'A Jungle Hut gift box decorated with peacocks and flowers' };
+
 export const gifts = [
-  { name: 'Tea Discovery', contents: 'Assam, Darjeeling, masala chai and a green tea', src: '/media/cat-gift.webp', alt: 'A Jungle Hut gift box decorated with peacocks and flowers' },
-  { name: 'Coffee Lovers', contents: 'Arabica, Robusta and Indian filter coffee', src: '/media/cat-gift.webp', alt: 'A Jungle Hut gift box decorated with peacocks and flowers' },
-  { name: 'Wellness-Inspired', contents: 'Herbal blends, green tea and plain makhana', src: '/media/cat-gift.webp', alt: 'A Jungle Hut gift box decorated with peacocks and flowers' },
-  { name: 'Festive', contents: 'Masala chai, seasoned makhana and whole spices', src: '/media/cat-gift.webp', alt: 'A Jungle Hut gift box decorated with peacocks and flowers' },
-  { name: 'Indian Heritage', contents: 'One classic from each range, with its story', src: '/media/cat-gift.webp', alt: 'A Jungle Hut gift box decorated with peacocks and flowers' },
-  { name: 'Corporate Hampers', contents: 'A mixed selection, with your branding', src: '/media/cat-gift.webp', alt: 'A Jungle Hut gift box decorated with peacocks and flowers' },
+  { name: 'Tea Discovery', contents: 'Assam, Darjeeling, masala chai and a green tea' },
+  { name: 'Coffee Lovers', contents: 'Arabica, Robusta and Indian filter coffee' },
+  { name: 'Wellness-Inspired', contents: 'Herbal blends, green tea and plain makhana' },
+  { name: 'Festive', contents: 'Masala chai, seasoned makhana and whole spices' },
+  { name: 'Indian Heritage', contents: 'One classic from each range, with its story' },
+  { name: 'Corporate Hampers', contents: 'A mixed selection, with your branding' },
 ];
 
 export const stories = [

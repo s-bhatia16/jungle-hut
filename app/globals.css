@@ -181,9 +181,20 @@ p { max-width: 62ch; text-wrap: pretty; }
 .spice-group li > div p { line-height: 1.4; }
 
 /* 11. Gifts */
-.gifts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 44px var(--gap); }
-.gifts .media { aspect-ratio: 4/3; }
-.gifts h3, .gifts h2 { margin: 18px 0 4px; }
+/* Background matches the photo's own, so the box sits on the page */
+.gift-feature { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); align-items: center; background: #f6f1f2; }
+.gift-photo { display: grid; place-items: center; }
+.gift-photo img { width: 100%; max-width: 760px; height: auto; }
+.gift-text { display: grid; gap: 22px; justify-items: start; padding: var(--pad) clamp(20px, 4.5vw, 72px) var(--pad) clamp(20px, 3vw, 48px); }
+@media (min-width: 1464px) { .gift-text { padding-right: calc((100vw - var(--max)) / 2); } }
+.gift-names { display: flex; flex-wrap: wrap; gap: 8px; }
+.gift-names li { padding: 7px 16px; border-radius: 99px; background: #fff; font-weight: 500; }
+.gift-list { display: grid; gap: 14px; width: 100%; max-width: 520px; }
+.gift-list div { padding-top: 12px; border-top: 1.5px solid rgb(6 54 45 / .15); }
+.gift-list dt { font: 400 20px/1.25 var(--display); }
+.gift-list dd { font-size: 16px; }
+.gift-page { padding-top: 84px; }
+.gift-page h1 { font-size: clamp(34px, 4.3vw, 62px); }
 
 /* 12 to 14. Forms */
 .builder { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 40px 80px; align-items: start; }
@@ -280,9 +291,9 @@ p { max-width: 62ch; text-wrap: pretty; }
 .page-top { padding-top: clamp(150px, 15vw, 210px); }
 .page-top > .wrap { display: grid; gap: 24px; justify-items: start; }
 .page-top h1 { max-width: 18ch; }
-.gifts h2, .mosaic h2 { font-size: 24px; letter-spacing: 0; }
-.page-top > .gifts, .page-top > .mosaic, .page-top > .split { display: grid; justify-items: stretch; }
-.page-top > .gifts, .page-top > .mosaic { gap: 44px var(--gap); margin-top: 60px; }
+.mosaic h2 { font-size: 24px; letter-spacing: 0; }
+.page-top > .mosaic, .page-top > .split { display: grid; justify-items: stretch; }
+.page-top > .mosaic { gap: 44px var(--gap); margin-top: 60px; }
 .page-top > .split { gap: 40px 80px; }
 .page-top .split .form { width: 100%; }
 .page-top .split h1 { font-size: clamp(34px, 4.3vw, 62px); }
@@ -338,7 +349,10 @@ p { max-width: 62ch; text-wrap: pretty; }
   .steps h3 { margin: 8px 0 2px; align-self: end; }
   .journey-buttons { display: none; }
   .coffee-group { grid-template-columns: minmax(0, 1fr); }
-  .bowls, .gifts { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 32px; }
+  .gift-feature { grid-template-columns: minmax(0, 1fr); padding-top: 12px; }
+  .gift-photo img { max-width: 520px; }
+  .gift-text { padding: 28px clamp(20px, 4.5vw, 72px) 64px; }
+  .bowls { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 32px; }
   .spice-group, .spice-group.g2, .spice-group.g1 { grid-column: 1 / -1; }
   .spice-group ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .spice-group.g5 li:last-child { grid-column: 1 / -1; min-height: 190px; }
@@ -409,3 +423,4 @@ body:has(main > :last-child.marigold) .footer { background: var(--marigold); }
 @media (max-width: 400px) {
   .pillars { grid-template-columns: minmax(0, 1fr); gap: 22px; }
 }
+.gift-feature.gift-page { padding-top: 84px; }
