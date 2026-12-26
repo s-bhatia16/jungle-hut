@@ -1,8 +1,9 @@
 'use client';
 import { useEffect, useRef, useState } from 'react';
 import Icon from './Icon';
+import Reel from './Reel';
 
-export default function Journey({ id, journey, theme }) {
+export default function Journey({ id, journey, theme, clips }) {
   const list = useRef(null);
   const [edge, setEdge] = useState({ start: true, end: false });
 
@@ -24,6 +25,7 @@ export default function Journey({ id, journey, theme }) {
         <h2>{journey.title}</h2>
         <p>{journey.note}</p>
       </div>
+      {clips && <div className="wrap journey-reel"><Reel clips={clips} /></div>}
       <ol className="steps" ref={list} tabIndex={0} aria-label="Steps, in order">
         {journey.steps.map((s) => (
           <li key={s.name}>

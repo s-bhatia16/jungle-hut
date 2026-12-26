@@ -51,13 +51,13 @@ export const clips = {
 };
 
 export const teas = [
-  { name: 'Assam Black Tea', note: 'Bold and malty. Takes milk well.' },
+  { name: 'Assam Black Tea', note: 'Bold and malty. Takes milk well.', src: '/media/tea-assam.webp', alt: 'A glass cup of dark Assam tea with loose leaves on a wooden scoop' },
   { name: 'Darjeeling Tea', note: 'Light and floral, with a hint of muscat grape.' },
   { name: 'Masala Chai', note: 'Black tea simmered with milk and warm spice.', src: '/media/card-chai.webp', alt: 'A steaming glass mug of spiced tea with a cinnamon stick', position: '62% 50%' },
-  { name: 'English Breakfast', note: 'Full, brisk and familiar.' },
-  { name: 'Green Tea', note: 'Fresh and grassy, with a clean finish.' },
-  { name: 'Herbal Blends', note: 'Leaves, flowers and roots. Soft and aromatic.' },
-  { name: 'Chai Masala', note: 'The spice blend on its own, to stir into any tea.', kind: 'Spice Blend' },
+  { name: 'English Breakfast', note: 'Full, brisk and familiar.', src: '/media/tea-breakfast.webp', alt: 'A cup of black tea with loose leaves, a milk jug and a croissant' },
+  { name: 'Green Tea', note: 'Fresh and grassy, with a clean finish.', src: '/media/tea-green.webp', alt: 'A steaming glass cup of green tea with fresh tea leaves', position: '50% 52%' },
+  { name: 'Herbal Blends', note: 'Leaves, flowers and roots. Soft and aromatic.', src: '/media/tea-herbal.webp', alt: 'A wooden bowl of dried herbal tea with rose petals and chamomile', position: '45% 52%' },
+  { name: 'Chai Masala', note: 'The spice blend on its own, to stir into any tea.', kind: 'Spice Blend', src: '/media/tea-chai-masala.webp', alt: 'A bowl of ground chai spice with cinnamon, ginger, cardamom and cloves', position: '45% 45%' },
 ];
 
 export const coffee = [
@@ -183,13 +183,13 @@ export const stories = [
   { slug: 'assam-tea-gardens', title: "Inside Assam's Tea Gardens", excerpt: 'Flat, green and humid, the Brahmaputra valley grows tea known for its strength and malt. Meet the gardens behind the breakfast cup.', where: 'Assam, north-east India', when: 'Plucking runs roughly March to November', src: '/media/pickers.webp', alt: 'Three women in bright saris picking tea between rows of bushes' },
   { slug: 'coffee-estates-of-coorg', title: 'The Coffee Estates of Coorg', excerpt: 'Coffee here grows under a canopy of taller trees, often with pepper vines climbing the trunks.', where: 'Kodagu, Karnataka', when: 'Blossom in spring, harvest in winter', src: '/media/story-coorg.webp', alt: 'Rows of coffee bushes heavy with red cherries' },
   { slug: 'koraput-coffee', title: 'Discovering Koraput and Its Coffee Heritage', excerpt: 'In the hills of southern Odisha, small farms are building a name for their coffee.', where: 'Koraput, Odisha', when: 'Cooler and drier from November', src: '/media/story-koraput.webp', alt: 'A farmer picking ripe coffee cherries by hand', position: '60% 50%' },
-  { slug: 'makhana-of-bihar', title: 'The Makhana Traditions of Bihar', excerpt: 'Follow the harvest into the ponds of Mithila, where makhana is a craft as much as a crop.', where: 'Mithila, Bihar', when: 'Harvest from late summer', label: 'Makhana harvest in a Bihar pond' },
+  { slug: 'makhana-of-bihar', title: 'The Makhana Traditions of Bihar', excerpt: 'Follow the harvest into the ponds of Mithila, where makhana is a craft as much as a crop.', where: 'Mithila, Bihar', when: 'Harvest from late summer', src: '/media/story-bihar.webp', alt: 'Farmers wading in a pond at sunset, with a basket of fox nuts in front', position: '50% 60%' },
   { slug: 'spice-trails', title: 'The Spice Trails of India', excerpt: 'Pepper once drew ships from across the world to the Malabar coast. The markets still smell of it.', where: 'Kochi and the Kerala hills', when: 'Most comfortable December to March', src: '/media/chillifall.webp', alt: 'Chilli flakes falling into a wooden bowl' },
 ];
 
 export const culture = [
-  { title: 'Bharatanatyam', featured: true, text: 'A classical dance from Tamil Nadu, told with footwork, hands and eyes.', label: 'Bharatanatyam dancer in performance', area: 'a' },
-  { title: 'Yoga', featured: true, text: 'A practice of breath, body and attention, thousands of years in the making.', src: '/media/yoga.webp', alt: 'A person in a warrior pose on a rock by the sea at sunset', position: '55% 50%', area: 'b' },
+  { title: 'Bharatanatyam', featured: true, text: 'A classical dance from Tamil Nadu, told with footwork, hands and eyes.', src: '/media/culture-bharatanatyam.webp', alt: 'A Bharatanatyam dancer in a blue and gold costume, mid-pose', position: '50% 22%', area: 'a' },
+  { title: 'Yoga', featured: true, text: 'A practice of breath, body and attention, thousands of years in the making.', src: '/media/culture-yoga.webp', alt: 'A yoga mat, bell and flowers on a terrace overlooking hills at sunrise', position: '50% 62%', area: 'b' },
   { title: 'Odissi', text: "Curved, sculptural poses that echo Odisha's temple carvings.", label: 'Odissi dancer, temple setting', area: 'c' },
   { title: 'Kathak', text: 'Storytelling in fast spins and ringing ankle bells.', label: 'Kathak dancer mid-spin', area: 'd' },
   { title: 'Arts and Craft', text: 'Handloom, block print, clay and metal, made much as they always were.', label: 'Artisan at work, hands close up', area: 'e' },
@@ -199,6 +199,15 @@ export const culture = [
 
 // The Our Products page, in order. Each entry is a range
 // (cards in components/Ranges.jsx) followed by its journey.
+// Clips shown with a journey on the Our Products page.
+export const journeyClips = {
+  tea: [
+    { label: 'Fresh tea leaves withering on trays', src: '/media/clips/tea-withering.mp4', poster: '/media/clips/tea-withering.jpg' },
+    { label: 'Tea leaves turning in a processing machine', src: '/media/clips/tea-processing.mp4', poster: '/media/clips/tea-processing.jpg' },
+    { label: 'Dried loose tea leaves', src: '/media/clips/tea-dried.mp4', poster: '/media/clips/tea-dried.jpg' },
+  ],
+};
+
 export const products = [
   { id: 'tea', interest: 'tea', title: 'Tea and Chai Masala', intro: 'From bold Assam brews to delicate Darjeeling leaves and comforting masala chai.', journey: 'tea', theme: 'marigold', media: categories[0] },
   { id: 'coffee', interest: 'coffee', title: 'Coffee', intro: 'Beans from shaded estates, in the format and roast you prefer.', journey: 'coffee', theme: 'brown', media: categories[1] },

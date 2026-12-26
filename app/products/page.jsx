@@ -5,7 +5,7 @@ import NotifyLink from '@/components/NotifyLink';
 import { ranges } from '@/components/Ranges';
 import Link from 'next/link';
 import { Fragment } from 'react';
-import { journeys, products } from '@/content/home';
+import { journeyClips, journeys, products } from '@/content/home';
 
 export const metadata = {
   title: 'Our Products',
@@ -41,7 +41,7 @@ export default function Products() {
               </div>
             </div>
           </section>
-          <Journey id={`${p.id}-journey`} journey={journeys[p.journey]} theme={p.theme} />
+          <Journey id={`${p.id}-journey`} journey={journeys[p.journey]} theme={p.theme} clips={journeyClips[p.id]} />
         </Fragment>
         );
       })}

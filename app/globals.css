@@ -151,6 +151,7 @@ p { max-width: 62ch; text-wrap: pretty; }
 .icon { width: 52px; }
 .steps h3 { margin: 20px 0 6px; font-size: 21px; }
 .steps p { font-size: 17px; line-height: 1.4; }
+.journey-reel { margin-top: 40px; }
 .journey-buttons { display: flex; gap: 12px; margin-top: 16px; }
 .journey-buttons.is-hidden { display: none; }
 .journey-buttons button { min-height: 44px; padding: 8px 20px; border: 2px solid currentColor; border-radius: 99px; background: none; font-weight: 600; }
